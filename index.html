@@ -4,10 +4,109 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Plataforma Académica Básica</title>
+
+    <!-- Conexión con el archivo CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Plataforma Académica Básica</h1>
-    <script src="script.js"></script>
+
+    <header class="header">
+        <div class="container header-content">
+            <h1>Plataforma Académica Básica</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#equipo">Integrantes</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <div class="container">
+                <h2>Bienvenido a la Plataforma Académica</h2>
+                <p>
+                    Proyecto académico desarrollado para practicar el flujo colaborativo
+                    de trabajo con Git y GitHub.
+                </p>
+                <a href="#servicios" class="btn">Ver funcionalidades</a>
+            </div>
+        </section>
+
+        <section id="servicios" class="section">
+            <div class="container">
+                <h2>Funcionalidades iniciales</h2>
+
+                <div class="cards">
+                    <article class="card">
+                        <h3>Gestión de estudiantes</h3>
+                        <p>
+                            Módulo pensado para registrar y consultar información básica
+                            de los estudiantes.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Consulta de asignaturas</h3>
+                        <p>
+                            Espacio destinado a visualizar las materias disponibles dentro
+                            de la plataforma.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Seguimiento académico</h3>
+                        <p>
+                            Funcionalidad inicial para representar el avance académico
+                            de los estudiantes.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="equipo" class="section section-alt">
+            <div class="container">
+                <h2>Integrantes del proyecto</h2>
+
+                <div class="team">
+                    <div class="member">
+                        <h3>Andrés Alejandro Pérez García</h3>
+                        <p>Integrante del equipo de desarrollo.</p>
+                    </div>
+
+                    <div class="member">
+                        <h3>Boris Leonardo Duran Cortes</h3>
+                        <p>Integrante del equipo de desarrollo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <div class="container">
+                <h2>Información académica</h2>
+
+                <div class="info-box">
+                    <p><strong>Asignatura:</strong> Ingeniería de Software III</p>
+                    <p><strong>Docente:</strong> Msc. Ing. Andrés Eduardo Rivera Gómez</p>
+                    <p><strong>Semana:</strong> No. 3 - Control de versiones con Git y GitHub</p>
+                    <p><strong>Taller:</strong> Gestión colaborativa de un proyecto con Git y GitHub</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>
+            &copy; 2026 Plataforma Académica Básica. Proyecto académico con Git y GitHub.
+        </p>
+    </footer>
+
 </body>
 </html>
